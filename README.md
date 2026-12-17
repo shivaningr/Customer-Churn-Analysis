@@ -149,7 +149,7 @@ Built an interactive Excel dashboard featuring:
 
 ```text
 
-Customer-Churn-Analysis/
+Customer-Churn-Analysis
 
 │
 
@@ -157,13 +157,13 @@ Customer-Churn-Analysis/
 
 ├── README.md
 
-└── Screenshots/
+└── Screenshots
 
-&#x20;   ├── 01_Churn_Dashboard.png
+    ├── 01_Churn_Dashboard.png
 
-&#x20;   ├── 02_Analysis_Overview.png
+    ├── 02_Analysis_Overview.png
 
-&#x20;   └── 03_Analysis_Heatmaps.png
+    └── 03_Analysis_Heatmaps.png
 
 ```
 
