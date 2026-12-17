@@ -1,150 +1,149 @@
-\# Customer Churn Analysis – Excel
+# Customer Churn Analysis – Excel
 
 
 
-\## Project Overview
+## Project Overview
 
 An end-to-end customer churn analysis project using Microsoft Excel. The objective is to identify customer segments with high churn, understand factors associated with customer attrition, and provide insights to support customer retention strategies.
 
 
 
-\## Tools \& Techniques
+## Tools & Techniques
 
-\- Microsoft Excel
+- Microsoft Excel
 
-\- Power Query – Data Cleaning and Transformation
+- Power Query – Data Cleaning and Transformation
 
-\- Pivot Tables – Data Analysis and Aggregation
+- Pivot Tables – Data Analysis and Aggregation
 
-\- Pivot Charts – Data Visualization
+- Pivot Charts – Data Visualization
 
-\- Slicers – Interactive Filtering
+- Slicers – Interactive Filtering
 
-\- Conditional Formatting – Heatmap Analysis
-
-
-
-\## Dataset Overview
-
-\- Total Customers: 1,186
-
-\- Churned Customers: 425
-
-\- Active Customers: 761
-
-\- Overall Churn Rate: 35.83%
+- Conditional Formatting – Heatmap Analysis
 
 
 
-\## Project Workflow
+## Dataset Overview
+
+- Total Customers: 1,186
+
+- Churned Customers: 425
+
+- Active Customers: 761
+
+- Overall Churn Rate: 35.83%
+
+
+## Project Workflow
 
 
 
-\### 1. Data Cleaning
+### 1. Data Cleaning
 
 Used Power Query to inspect, clean, and transform the original dataset before analysis.
 
 
 
-\### 2. Exploratory Data Analysis
+### 2. Exploratory Data Analysis
 
 Analysed customer churn across:
 
-\- Demographics
+- Demographics
 
-\- Contract Types
+- Contract Types
 
-\- Tenure Groups
+- Tenure Groups
 
-\- Internet Services
+- Internet Services
 
-\- Support Calls
+- Support Calls
 
-\- Customer Satisfaction (NPS)
+- Customer Satisfaction (NPS)
 
 
 
-\### 3. Calculated Fields
+### 3. Calculated Fields
 
 Created additional fields to support segmentation and analysis:
 
-\- Age Group
+- Age Group
 
-\- Tenure Group
+- Tenure Group
 
-\- NPS Category
+- NPS Category
 
-\- Revenue at Risk
+- Revenue at Risk
 
-\- Support Call Group
+- Support Call Group
 
 
 
-\### 4. Heatmap Analysis
+### 4. Heatmap Analysis
 
 Created heatmaps to investigate churn patterns across:
 
-\- Contract Type and Tenure
+- Contract Type and Tenure
 
-\- Contract Type and Internet Service
+- Contract Type and Internet Service
 
-\- Support Calls and Contract Type
+- Support Calls and Contract Type
 
-\- NPS and Tenure
+- NPS and Tenure
 
 
 
-\### 5. Dashboard Development
+### 5. Dashboard Development
 
 Built an interactive Excel dashboard featuring:
 
-\- Six KPI cards
+- Six KPI cards
 
-\- 11 charts
+- 11 charts
 
-\- Interactive slicers
+- Interactive slicers
 
-\- Customer Risk Prioritization Matrix
+- Customer Risk Prioritization Matrix
 
-\- Key findings and recommendations
-
-
-
-\## Key Findings
+- Key findings and recommendations
 
 
 
-\- Overall customer churn rate: 35.83%.
-
-\- Month-to-month contract customers had the highest churn rate (58.20%).
-
-\- Two-year contract customers had the lowest churn rate (10.13%).
-
-\- Customers making 5–7 support calls showed a churn rate of 77.78%.
-
-\- Customers with 0–12 months of tenure had a churn rate of 55.80%.
-
-\- Monthly revenue at risk: ₹4,23,824.
+## Key Findings
 
 
 
-\## Business Recommendations
+- Overall customer churn rate: 35.83%.
+
+- Month-to-month contract customers had the highest churn rate (58.20%).
+
+- Two-year contract customers had the lowest churn rate (10.13%).
+
+- Customers making 5–7 support calls showed a churn rate of 77.78%.
+
+- Customers with 0–12 months of tenure had a churn rate of 55.80%.
+
+- Monthly revenue at risk: ₹4,23,824.
 
 
 
-\- Focus retention efforts on month-to-month contract customers.
-
-\- Improve customer onboarding and engagement during the first year.
-
-\- Investigate recurring customer complaints and support issues.
-
-\- Prioritise dissatisfied customers for proactive retention initiatives.
-
-\- Monitor high-risk customer segments regularly.
+## Business Recommendations
 
 
 
-\## Project Structure
+- Focus retention efforts on month-to-month contract customers.
+
+- Improve customer onboarding and engagement during the first year.
+
+- Investigate recurring customer complaints and support issues.
+
+- Prioritise dissatisfied customers for proactive retention initiatives.
+
+- Monitor high-risk customer segments regularly.
+
+
+
+## Project Structure
 
 
 
@@ -160,41 +159,41 @@ Customer-Churn-Analysis/
 
 └── Screenshots/
 
-&#x20;   ├── 01\_Churn\_Dashboard.png
+&#x20;   ├── 01_Churn_Dashboard.png
 
-&#x20;   ├── 02\_Analysis\_Overview.png
+&#x20;   ├── 02_Analysis_Overview.png
 
-&#x20;   └── 03\_Analysis\_Heatmaps.png
+&#x20;   └── 03_Analysis_Heatmaps.png
 
 ```
 
 
 
-\## Dashboard Preview
+## Dashboard Preview
 
 
 
-!\[Customer Churn Dashboard](Screenshots/01\_Churn\_Dashboard.png)
+![Customer Churn Dashboard](Screenshots/01_Churn_Dashboard.png)
 
 
 
-\## Analysis Overview
+## Analysis Overview
 
 
 
-!\[Analysis Overview](Screenshots/02\_Analysis\_Overview.png)
+![Analysis Overview](Screenshots/02_Analysis_Overview.png)
 
 
 
-\## Heatmap Analysis
+## Heatmap Analysis
 
 
 
-!\[Churn Heatmaps](Screenshots/03\_Analysis\_Heatmaps.png)
+![Churn Heatmaps](Screenshots/03_Analysis_Heatmaps.png)
 
 
 
-\## Conclusion
+## Conclusion
 
 
 
